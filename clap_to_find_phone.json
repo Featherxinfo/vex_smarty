@@ -10,8 +10,8 @@
     "appzy_interstialStatus": "1",
     "appzy_nativeStatus": "0",
     "appzy_bannerStatus": "0",
-    "appzy_appOpenId": "ca-app-pub-2296786317629837/1218233963",
-    "appzy_interstitialId": "ca-app-pub-2296786317629837/8819190684",
+    "appzy_appOpenId": "ca-app-pub-2296786317629837/5712203003",
+    "appzy_interstitialId": "ca-app-pub-2296786317629837/6370678555",
     "appzy_bannerId": "",
     "appzy_nativeId": "",
     "appzy_forwardClick": "3",
@@ -41,93 +41,93 @@
     "appzy_oneTimeRequest": "0",
   "appzy_screenAds": {
     "start": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/9268304635",
+      "bannerId": "ca-app-pub-2296786317629837/9612240369",
       "adsPriority": "native"
     },
     "privacy_policy": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/9268304635",
+      "bannerId": "ca-app-pub-2296786317629837/9612240369",
       "adsPriority": "native"
     },
     "main": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/3729358290",
+      "bannerId": "ca-app-pub-2296786317629837/2798265052",
       "adsPriority": "native"
     },
     "last": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/9268304635",
+      "bannerId": "ca-app-pub-2296786317629837/2798265052",
       "adsPriority": "native"
     },
     "more_app_data": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/3729358290",
+      "bannerId": "ca-app-pub-2296786317629837/1294766640",
       "adsPriority": "native"
     },
     "home": {
-      "nativeId": "ca-app-pub-2296786317629837/7553046750",
-      "bannerId": "ca-app-pub-2296786317629837/4717220186",
+      "nativeId": "ca-app-pub-2296786317629837/6115848481",
+      "bannerId": "ca-app-pub-2296786317629837/1294766640",
       "adsPriority": "native"
     },
     "guide": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/9268304635",
+      "bannerId": "ca-app-pub-2296786317629837/9612240369",
       "adsPriority": "native"
     },
     "apps_block": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/6115848481",
+      "bannerId": "ca-app-pub-2296786317629837/2798265052",
       "adsPriority": "native"
     },
     "flash_settings": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/3729358290",
+      "bannerId": "ca-app-pub-2296786317629837/2798265052",
       "adsPriority": "native"
     },
     "read_contact": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/9268304635",
+      "bannerId": "ca-app-pub-2296786317629837/9612240369",
       "adsPriority": "native"
     },
     "screen_block": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/3729358290",
+      "bannerId": "ca-app-pub-2296786317629837/2798265052",
       "adsPriority": "native"
     },
     "show_all_apps": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/3729358290",
+      "bannerId": "ca-app-pub-2296786317629837/9612240369",
       "adsPriority": "native"
     },
     "whistle_sound": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/3729358290",
+      "bannerId": "ca-app-pub-2296786317629837/2798265052",
       "adsPriority": "native"
     },
     "detail": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/6115848481",
+      "bannerId": "ca-app-pub-2296786317629837/9612240369",
       "adsPriority": "native"
     },
     "battery_announce": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/9268304635",
+      "bannerId": "ca-app-pub-2296786317629837/1294766640",
       "adsPriority": "native"
     },
     "sms_name_announce": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/3729358290",
+      "bannerId": "ca-app-pub-2296786317629837/1294766640",
       "adsPriority": "native"
     },
     "call_name_announce": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/6115848481",
+      "bannerId": "ca-app-pub-2296786317629837/2798265052",
       "adsPriority": "native"
     },
     "block_screen": {
-      "nativeId": "YOUR_NATIVE_ID",
-      "bannerId": "YOUR_BANNER_ID",
+      "nativeId": "ca-app-pub-2296786317629837/9268304635",
+      "bannerId": "ca-app-pub-2296786317629837/1294766640",
       "adsPriority": "native"
     }
   }
